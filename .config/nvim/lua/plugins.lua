@@ -91,6 +91,7 @@ require("mason-tool-installer").setup({
   ensure_installed = {
     "lua_ls",
     "basedpyright",
+    "ruff",
     "ts_ls",
     "jsonls",
     "stylua",
@@ -169,6 +170,7 @@ require("mason-lspconfig").setup({
 vim.lsp.enable({
   "lua_ls",
   "basedpyright",
+  "ruff",
   "jsonls",
   "stylua",
   "prettier",
